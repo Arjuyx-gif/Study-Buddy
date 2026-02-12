@@ -1,24 +1,35 @@
-# Study-Buddy
-A modern Retrieval-Augmented Generation (RAG) chatbot that allows users to upload PDF documents and interact with them using natural language.
-The system retrieves relevant document context using FAISS vector search and generates grounded answers using Google Gemini LLM.
+📌 Project Description
 
+A modern Retrieval-Augmented Generation (RAG) chatbot that allows users to upload PDF documents and interact with them using natural language. The system retrieves relevant document context using FAISS vector search and generates grounded answers using Google Gemini LLM.
 
 ✨ Features
+
 📄 PDF upload support (single document)
+
 ✂️ Intelligent text chunking with overlap
+
 🧠 Semantic search using HuggingFace embeddings
+
 🔍 FAISS-powered vector retrieval
-💬 Context-aware chatbot (RAG)
+
+💬 Context-aware chatbot (RAG pipeline)
+
 🕘 Persistent chat history (session-based)
+
 ⚡ Fast inference with Gemini Flash Lite
+
 🔐 Secure API key handling via .env
 
-
-
 🧰 Tech Stack
+
 Frontend: Streamlit
+
 LLM: Google Gemini (gemini-2.5-flash-lite)
+
 Embeddings: HuggingFace all-MiniLM-L6-v2
-Vector DB: FAISS
+
+Vector Database: FAISS
+
 Frameworks: LangChain, PyPDF
-Language: Python
+
+Programming Language: Python
