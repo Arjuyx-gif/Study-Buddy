@@ -1,4 +1,4 @@
-# 🤖 RAG-Based PDF Chatbot
+# 🤖 RAG-Based STUDY BUDDY
 
 A modern **Retrieval-Augmented Generation (RAG)** chatbot that allows users to upload PDF documents and interact with them using natural language.  
 The system retrieves relevant document context using **FAISS vector search** and generates grounded answers using **Google Gemini LLM**.
